@@ -6,7 +6,7 @@
     <a href="https://sharifibrahimdev.github.io/"><img src="https://img.shields.io/badge/Portfolio-sharifibrahimdev.github.io-0E7490?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://linkedin.com/in/ibrahim-sharif-abubakar-2517a6297"><img src="https://img.shields.io/badge/LinkedIn-Ibrahim%20Sharif-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:iasharif114@gmail.com"><img src="https://img.shields.io/badge/Email-iasharif114%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://play.google.com/store/apps/details?id=com.sharifibrahimdev.abdullahibinumar"><img src="https://img.shields.io/badge/Google%20Play-Live%20App-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
+    <a href="https://play.google.com/store/apps/details?id=com.k99consult.makapay"><img src="https://img.shields.io/badge/Google%20Play-3%20Live%20Apps-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
   </p>
 </div>
 
@@ -16,7 +16,7 @@
 
 I am a Flutter Mobile Engineer with 3+ years of experience engineering high-performance, real-world mobile applications using Flutter and Dart. I specialize in bridging intuitive UI/UX design with scalable system architecture, robust offline-first synchronization, and secure backend integrations.
 
-- 📱 **Production Delivery:** Published and actively maintain live software on the Google Play Store.
+- 📱 **Production Delivery:** Published multiple applications on the Google Play Store.
 - 🏗️ **Architecture & State:** Experienced in Clean Architecture, Riverpod, Bloc, Provider, and GetX.
 - 👨‍🏫 **Technical Leadership:** Mobile Development Facilitator at DCL HUB (Skills Up Programme), mentoring emerging engineers.
 - 🌍 **Availability:** Open to international remote opportunities (Full-time & Contract).
@@ -39,17 +39,29 @@ I am a Flutter Mobile Engineer with 3+ years of experience engineering high-perf
 
 ### 📱 Featured Projects
 
-#### 1. [Sheikh Abdullahi Bin Umar — Published Android Application](https://play.google.com/store/apps/details?id=com.sharifibrahimdev.abdullahibinumar)
+#### 1. [MakaPay — Published Android Application](https://play.google.com/store/apps/details?id=com.k99consult.makapay)
+- Live on the Google Play Store.
+- [View on Google Play](https://play.google.com/store/apps/details?id=com.k99consult.makapay)
+
+#### 2. [1001 Authentic Hadiths — Published Android Application](https://play.google.com/store/apps/details?id=com.sharifibrahimdev.alfuhadithinwahadith) · [Source Code](https://github.com/SharifIbrahimDev/alfu-hadithin-wa-hadith-1001)
+- A thematic compendium of 1,001 authentic Prophetic traditions, organized into 20 topics.
+- Includes an in-app reader, Arabic and English content, search, text-to-speech, PDF export, daily reminders, and sharing features.
+- Live on the Google Play Store.
+
+#### 3. [Tuhfatul Wildan — Published Android Application](https://play.google.com/store/apps/details?id=com.sharifibrahimdev.tuhfah) · [Source Code](https://github.com/SharifIbrahimDev/tuhfah)
+- Published Android application, available on the Google Play Store.
+
+#### 4. [Sheikh Abdullahi Bin Umar — Published Android Application](https://play.google.com/store/apps/details?id=com.sharifibrahimdev.abdullahibinumar)
 - **Tech Stack:** Flutter, Dart, Background Audio Service, Local Storage, Dynamic Localization
 - Published production application on Google Play providing structured audio streaming and lessons.
 - Integrated background playback, offline media downloading, and localized UI in English, Hausa, and Arabic.
 
-#### 2. POS System (Flutter + Symfony API)
+#### 5. POS System (Flutter + Symfony API)
 - **Tech Stack:** Flutter, Dart, Symfony REST API, SQLite, JWT Auth
 - Commercial point-of-sale client managing inventory, deposits, withdrawals, and receipt workflows.
 - Implemented offline-first transaction caching and automatic synchronization upon network recovery.
 
-#### 3. School Management System (Flutter + Firebase)
+#### 6. School Management System (Flutter + Firebase)
 - **Tech Stack:** Flutter, Firebase Auth, Cloud Firestore, Cloud Functions
 - Multi-role mobile platform tailored for Administrators, Teachers, Parents, and Students.
 - Features real-time grade updates, attendance tracking, and secure role-based dashboard views.
@@ -75,7 +87,7 @@ I am a Flutter Mobile Engineer with 3+ years of experience engineering high-perf
 
 ### 📫 Let's Connect
 
-- **Portfolio:** [sharifibrahimdev.github.io](https://sharifibrahimdev.github.io/)[cite: 1, 2]
-- **LinkedIn:** [linkedin.com/in/ibrahim-sharif-abubakar-2517a6297](https://www.linkedin.com/in/ibrahim-sharif-abubakar-2517a6297)[cite: 1, 2]
+- **Portfolio:** [sharifibrahimdev.github.io](https://sharifibrahimdev.github.io/)
+- **LinkedIn:** [linkedin.com/in/ibrahim-sharif-abubakar-2517a6297](https://www.linkedin.com/in/ibrahim-sharif-abubakar-2517a6297)
 - **Email:** [iasharif114@gmail.com](mailto:iasharif114@gmail.com)
 - **Location:** Kaduna, Nigeria *(Open to Remote Globally)*
