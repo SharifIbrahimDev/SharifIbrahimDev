@@ -39,9 +39,11 @@ I am a Flutter Mobile Engineer with 3+ years of experience engineering high-perf
 
 ### 📱 Featured Projects
 
-#### 1. [MakaPay — Published Android Application](https://play.google.com/store/apps/details?id=com.k99consult.makapay)
+#### 1. [MakaPay — School Management System | Published Android Application](https://play.google.com/store/apps/details?id=com.k99consult.makapay)
+- **Tech Stack:** Flutter, Dart, Firebase Authentication, Cloud Firestore
+- A multi-role school management application designed for Administrators, Teachers, Parents, and Students.
+- Supports role-based dashboards and school-management workflows.
 - Live on the Google Play Store.
-- [View on Google Play](https://play.google.com/store/apps/details?id=com.k99consult.makapay)
 
 #### 2. [1001 Authentic Hadiths — Published Android Application](https://play.google.com/store/apps/details?id=com.sharifibrahimdev.alfuhadithinwahadith) · [Source Code](https://github.com/SharifIbrahimDev/alfu-hadithin-wa-hadith-1001)
 - A thematic compendium of 1,001 authentic Prophetic traditions, organized into 20 topics.
@@ -60,11 +62,6 @@ I am a Flutter Mobile Engineer with 3+ years of experience engineering high-perf
 - **Tech Stack:** Flutter, Dart, Symfony REST API, SQLite, JWT Auth
 - Commercial point-of-sale client managing inventory, deposits, withdrawals, and receipt workflows.
 - Implemented offline-first transaction caching and automatic synchronization upon network recovery.
-
-#### 6. School Management System (Flutter + Firebase)
-- **Tech Stack:** Flutter, Firebase Auth, Cloud Firestore, Cloud Functions
-- Multi-role mobile platform tailored for Administrators, Teachers, Parents, and Students.
-- Features real-time grade updates, attendance tracking, and secure role-based dashboard views.
 
 ---
 
